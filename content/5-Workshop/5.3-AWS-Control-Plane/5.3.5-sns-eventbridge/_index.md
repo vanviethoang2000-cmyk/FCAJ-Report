@@ -1,7 +1,7 @@
 ---
 title: "SNS & EVENTBRIDGE"
 date: 2026-11-01
-weight: 2
+weight: 5
 chapter: false
 pre: " <b> 5.3.5. </b> "
 ---

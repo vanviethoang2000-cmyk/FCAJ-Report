@@ -1,7 +1,7 @@
 ---
 title: "Spring Boot Backend on ECS"
 date: 2026-11-01
-weight: 2
+weight: 3
 chapter: false
 pre: " <b> 5.3.3. </b> "
 ---
